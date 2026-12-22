@@ -1,0 +1,44 @@
+[
+  {
+    "id": "Q-01",
+    "title": "How the app is built",
+    "why": "Everything else stands on this. Changing it after M1 means rebuilding every screen.",
+    "by": "M1",
+    "ws": ["DATA", "UI", "OFF"],
+    "options": [
+      { "id": "pwa", "label": "An installable web app", "detail": "One codebase for every phone, no app store, and agents can test it in a headless browser. Notifications on iPhone need the app added to the home screen." },
+      { "id": "native", "label": "A native iPhone app", "detail": "The best camera and notifications. iPhone only, and each release goes through App Store review." },
+      { "id": "cross", "label": "A cross-platform native app", "detail": "iPhone and Android from one codebase, with native camera access. More build tooling, and store review for both." }
+    ],
+    "rec": "pwa",
+    "reason": "The pillars are speed and offline use, and a web app delivers both with the least to maintain. The cost is weaker notifications on iPhone, which M2 tests early."
+  },
+  {
+    "id": "Q-02",
+    "title": "Where product names come from",
+    "why": "It sets how often a scan fills itself in, what a scan costs, and what DATA-03 builds.",
+    "by": "M2",
+    "ws": ["DATA"],
+    "options": [
+      { "id": "open", "label": "An open product database", "detail": "Free, and covers most packaged food. Some entries are missing or wrong, so the user confirms each one." },
+      { "id": "paid", "label": "A paid product service", "detail": "Better coverage and cleaner names. A cost for every lookup, and an account to manage." },
+      { "id": "own", "label": "No lookup", "detail": "The first scan of a product asks for its name, and the phone remembers it. Nothing to pay and nothing to depend on, but the first week is all typing." }
+    ],
+    "rec": "open",
+    "reason": "Free and good enough to hit 8 of 10 in the M2 exit list. The lookup sits behind one module, so the source can change later."
+  },
+  {
+    "id": "Q-03",
+    "title": "How changes from 2 phones merge",
+    "why": "It decides whether an edit can ever be lost, and how hard SYNC-03 is.",
+    "by": "M3",
+    "ws": ["SYNC"],
+    "options": [
+      { "id": "field", "label": "The latest change wins, field by field", "detail": "Simple to build and to explain. 2 people changing the same field of the same item at the same time keep only the later one." },
+      { "id": "merge", "label": "A merge library that keeps every edit", "detail": "No edit is ever lost. A larger dependency, more data stored per item, and harder to debug." },
+      { "id": "one", "label": "One phone edits at a time", "detail": "Nothing to merge. Offline edits on a second phone are refused, which breaks the offline pillar." }
+    ],
+    "rec": "field",
+    "reason": "A pantry item has 5 small fields, and 2 people rarely change the same one in the same minute. Added and used-up items always merge cleanly under this rule."
+  }
+]

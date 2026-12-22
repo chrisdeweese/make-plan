@@ -1,0 +1,43 @@
+{
+  "id": "DATA",
+  "title": "Data and storage",
+  "summary": "The item model, local storage, the rules for expiry and the product lookup.",
+  "tasks": [
+    {
+      "id": "DATA-01",
+      "title": "Item model and local store",
+      "desc": "An item has a name, quantity, unit, location (fridge, freezer or cupboard) and an expiry date. Items are stored in IndexedDB behind one small module that the rest of the app calls. Nothing else touches the database.",
+      "milestone": "M1",
+      "size": "S",
+      "checks": [
+        "Items survive a page reload and a browser restart.",
+        "The store module has unit tests for add, edit, use up and delete."
+      ]
+    },
+    {
+      "id": "DATA-02",
+      "title": "Expiry rules",
+      "desc": "Sort items by days left. An item with no date sorts last. An opened item can take a shorter shelf life than a sealed one. Pure functions, no storage.",
+      "milestone": "M1",
+      "size": "S",
+      "deps": ["DATA-01"],
+      "checks": [
+        "Given 10 items with mixed dates, a unit test gets the expected order.",
+        "An item with no expiry date never shows as expiring."
+      ]
+    },
+    {
+      "id": "DATA-03",
+      "title": "Product lookup",
+      "desc": "Given a barcode, return a product name and a usual shelf life, from the source chosen in Q-02. Results are cached on the phone so a repeat scan needs no network.",
+      "milestone": "M2",
+      "size": "M",
+      "deps": ["DATA-01"],
+      "checks": [
+        "A known barcode returns a name in under 2 seconds on a phone connection.",
+        "A repeat scan of the same barcode works offline.",
+        "An unknown barcode falls back to typing the name, and the barcode is saved with the item."
+      ]
+    }
+  ]
+}

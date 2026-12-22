@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- App icon template. Black plate, one white glyph from icons.svg scaled into the middle, one gold gem.
+       Replace the glyph path; keep everything else, so every app reads as the same family. -->
+  <rect width="1024" height="1024" fill="#0a0a0a"/>
+  <g transform="translate(272 272) scale(20)" fill="none" stroke="#fafafa" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 21V4h13l-3 4.5 3 4.5H5"/>
+  </g>
+  <rect x="742" y="182" width="100" height="100" rx="18" transform="rotate(45 792 232)" fill="#ffc61a"/>
+</svg>

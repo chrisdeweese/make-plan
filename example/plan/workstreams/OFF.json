@@ -1,0 +1,31 @@
+{
+  "id": "OFF",
+  "title": "Offline and reminders",
+  "summary": "The installable app shell, working with no network, and the daily expiry reminder.",
+  "tasks": [
+    {
+      "id": "OFF-01",
+      "title": "Installable offline shell",
+      "desc": "A service worker caches the app so it opens with no network. The app can be added to the home screen with its own icon and name.",
+      "milestone": "M1",
+      "size": "M",
+      "checks": [
+        "With the network off, the app opens and every M1 screen works.",
+        "A new version is picked up on the next open, with no stale screen."
+      ]
+    },
+    {
+      "id": "OFF-02",
+      "title": "Expiry reminders",
+      "desc": "One notification in the morning that lists what has 3 days or fewer left. Never more than 1 a day, and none on a day with nothing expiring.",
+      "milestone": "M2",
+      "size": "M",
+      "deps": ["DATA-02", "OFF-01"],
+      "checks": [
+        "With 2 items at 3 days left, 1 notification arrives and names both.",
+        "With nothing expiring, no notification is sent.",
+        "Turning reminders off in settings stops them at once."
+      ]
+    }
+  ]
+}

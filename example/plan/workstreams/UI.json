@@ -1,0 +1,56 @@
+{
+  "id": "UI",
+  "title": "Screens",
+  "summary": "The home list, the add flow and the scan flow, built for one hand in a kitchen.",
+  "tasks": [
+    {
+      "id": "UI-01",
+      "title": "Home list",
+      "desc": "Items in 4 groups: Expiring soon, Fridge, Freezer and Cupboard. Swipe an item to mark it used up. No search and no filters in this milestone.",
+      "milestone": "M1",
+      "size": "M",
+      "deps": ["DATA-02"],
+      "checks": [
+        "Items expiring within 3 days appear in the first group.",
+        "Marking an item used up removes it, and it can be brought back for 5 seconds.",
+        "The list scrolls at 60 fps with 300 items on a 4-year-old phone."
+      ]
+    },
+    {
+      "id": "UI-02",
+      "title": "Add and edit an item",
+      "desc": "One form: name, quantity, location and expiry. Names used before are suggested as you type, with their last location and shelf life filled in.",
+      "milestone": "M1",
+      "size": "M",
+      "deps": ["DATA-01"],
+      "checks": [
+        "Adding an item that was added before takes 3 taps.",
+        "Every input has a label and opens the right keyboard on a phone."
+      ]
+    },
+    {
+      "id": "UI-03",
+      "title": "Empty and error states",
+      "desc": "An empty pantry says how to add the first item. A failed save says what happened and keeps what was typed.",
+      "milestone": "M1",
+      "size": "S",
+      "deps": ["UI-01", "UI-02"],
+      "checks": [
+        "A new install shows the empty state with 1 button.",
+        "With storage full, saving shows a message and the form keeps its values."
+      ]
+    },
+    {
+      "id": "UI-04",
+      "title": "Scan flow",
+      "desc": "Open the camera, read a barcode, show the product to confirm, save. Scanning several items in a row needs no trip back to the home list.",
+      "milestone": "M2",
+      "size": "L",
+      "deps": ["DATA-03", "UI-02"],
+      "checks": [
+        "5 items are scanned and saved in under 60 seconds.",
+        "Refusing camera access leads to typing the item, with one sentence on how to turn the camera on."
+      ]
+    }
+  ]
+}

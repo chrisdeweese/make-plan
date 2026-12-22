@@ -1,0 +1,54 @@
+{
+  "id": "SYNC",
+  "title": "Household sync",
+  "summary": "Accounts, a shared pantry, and merging changes made on several phones.",
+  "tasks": [
+    {
+      "id": "SYNC-01",
+      "title": "Sign in and households",
+      "desc": "Sign in with a link sent by email. Create a household, or join one with a 6-letter code. A pantry made before signing in becomes the household's pantry.",
+      "milestone": "M3",
+      "size": "M",
+      "checks": [
+        "A second phone joins a household with the code and sees its items.",
+        "Signing in on a phone that already has items keeps every item."
+      ]
+    },
+    {
+      "id": "SYNC-02",
+      "title": "Sync service",
+      "desc": "A small server that stores each household's items and sends changes to its other phones. The phone's local store stays the source for every screen.",
+      "milestone": "M3",
+      "size": "L",
+      "deps": ["SYNC-01", "DATA-01"],
+      "checks": [
+        "A change on 1 phone shows on another within 5 seconds.",
+        "A phone that was offline for a day catches up on its next open."
+      ]
+    },
+    {
+      "id": "SYNC-03",
+      "title": "Merging offline edits",
+      "desc": "When 2 phones change the same pantry while offline, both sets of changes are kept, by the rule chosen in Q-03.",
+      "milestone": "M3",
+      "size": "L",
+      "deps": ["SYNC-02"],
+      "checks": [
+        "2 phones each add 5 items offline. After both reconnect, both show all 10.",
+        "1 phone edits an item while another uses it up. The result is the same on both phones."
+      ]
+    },
+    {
+      "id": "SYNC-04",
+      "title": "Shopping list from used-up items",
+      "desc": "Items marked used up can be added to a shared shopping list with 1 tap. Parked: it is a second product inside the first, so it waits until sharing is proven.",
+      "milestone": "M3",
+      "size": "M",
+      "scope": "later",
+      "deps": ["SYNC-02"],
+      "checks": [
+        "A used-up item appears on the shopping list on both phones."
+      ]
+    }
+  ]
+}

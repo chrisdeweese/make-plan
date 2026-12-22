@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- 240×160 line drawings for empty states and open space. Strokes inherit from .art in juice.css.
+       Faint lines are the setting, ink is the subject, and exactly one thing is gold: the goal.
+       Ink is currentColor and the setting is the same color at low opacity, so both themes work. -->
+  <symbol id="board" viewBox="0 0 240 160">
+    <path d="M20 20h.01M45 20h.01M70 20h.01M95 20h.01M120 20h.01M145 20h.01M170 20h.01M195 20h.01M220 20h.01M20 44h.01M45 44h.01M70 44h.01M95 44h.01M120 44h.01M145 44h.01M170 44h.01M195 44h.01M220 44h.01M20 68h.01M45 68h.01M70 68h.01M95 68h.01M120 68h.01M145 68h.01M170 68h.01M195 68h.01M220 68h.01M20 92h.01M45 92h.01M70 92h.01M95 92h.01M120 92h.01M145 92h.01M170 92h.01M195 92h.01M220 92h.01M20 116h.01M45 116h.01M70 116h.01M95 116h.01M120 116h.01M145 116h.01M170 116h.01M195 116h.01M220 116h.01M20 140h.01M45 140h.01M70 140h.01M95 140h.01M120 140h.01M145 140h.01M170 140h.01M195 140h.01M220 140h.01" stroke-width="2.5" stroke-opacity="0.45"/>
+    <path d="M70 92 L120 68 L170 92" stroke-dasharray="1 6"/>
+    <rect x="57" y="79" width="26" height="26" rx="4.3" transform="rotate(45 70 92)"/>
+    <rect x="107" y="55" width="26" height="26" rx="4.3" transform="rotate(45 120 68)"/>
+    <rect x="153" y="75" width="34" height="34" rx="5.7" transform="rotate(45 170 92)" style="fill:var(--reward);stroke:var(--reward)"/>
+  </symbol>
+  <symbol id="arc" viewBox="0 0 240 160">
+    <path d="M16 136h208M40 132v8M90 132v8M140 132v8M190 132v8" stroke-opacity="0.45"/>
+    <path d="M24 28v100M20 28h8M20 53h8M20 78h8M20 103h8M20 128h8" stroke-opacity="0.45"/>
+    <path d="M44 136C70 60 130 30 196 44" stroke-dasharray="1 7" stroke-width="2.5" stroke-opacity="0.45"/>
+    <circle cx="44" cy="136" r="5"/>
+    <rect x="179" y="27" width="34" height="34" rx="5.7" transform="rotate(45 196 44)" style="fill:var(--reward);stroke:var(--reward)"/>
+  </symbol>
+  <symbol id="stack" viewBox="0 0 240 160">
+    <path d="M196 34v100M192 34h8M192 67h8M192 100h8M192 134h8" stroke-opacity="0.45"/>
+    <path d="M120 86l56 24-56 24-56-24z" stroke-opacity="0.45"/>
+    <path d="M120 58l56 24-56 24-56-24z"/>
+    <path d="M120 30l56 24-56 24-56-24z" style="fill:var(--reward);stroke:var(--reward)"/>
+  </symbol>
+  <symbol id="lost" viewBox="0 0 240 160">
+    <path d="M20 20h.01M45 20h.01M70 20h.01M95 20h.01M120 20h.01M145 20h.01M170 20h.01M195 20h.01M220 20h.01M20 44h.01M45 44h.01M70 44h.01M95 44h.01M120 44h.01M145 44h.01M170 44h.01M195 44h.01M220 44h.01M20 68h.01M45 68h.01M70 68h.01M95 68h.01M120 68h.01M145 68h.01M170 68h.01M195 68h.01M220 68h.01M20 92h.01M45 92h.01M70 92h.01M95 92h.01M120 92h.01M145 92h.01M170 92h.01M195 92h.01M220 92h.01M20 116h.01M45 116h.01M70 116h.01M95 116h.01M120 116h.01M145 116h.01M170 116h.01M195 116h.01M220 116h.01M20 140h.01M45 140h.01M70 140h.01M95 140h.01M120 140h.01M145 140h.01M170 140h.01M195 140h.01M220 140h.01" stroke-width="2.5" stroke-opacity="0.45"/>
+    <rect x="103" y="63" width="34" height="34" rx="5.7" transform="rotate(45 120 80)" stroke-dasharray="4 5"/>
+    <path d="M140 66 L176 40" stroke-dasharray="1 6"/>
+    <rect x="176" y="14" width="28" height="28" rx="5" transform="rotate(20 190 28)" style="fill:var(--reward);stroke:var(--reward)"/>
+  </symbol>
+</svg>

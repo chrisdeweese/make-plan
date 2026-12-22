@@ -1,0 +1,41 @@
+{
+  "name": "Larder",
+  "pitch": "A pantry tracker for home cooks: scan what you buy, see what you have, and get told what to use before it goes off. A web app that works offline on a phone in the kitchen.",
+  "pillars": [
+    { "title": "Faster than a paper list", "text": "Adding an item takes 1 scan or 3 taps. If it is slower than writing it down, nobody keeps it up." },
+    { "title": "Works with no signal", "text": "Every screen works offline. Changes sync when the phone is back online." },
+    { "title": "Tells you what to use", "text": "The home screen leads with what expires in the next 3 days." },
+    { "title": "One household, many phones", "text": "2 or more people share one pantry and see each other's changes." }
+  ],
+  "milestones": [
+    {
+      "id": "M1",
+      "title": "Track",
+      "goal": "Add, edit and use up items on one phone.",
+      "exit": [
+        "You add 20 items by hand in under 5 minutes.",
+        "The home screen lists items by expiry date, soonest first.",
+        "Everything works in airplane mode and is still there after a restart."
+      ]
+    },
+    {
+      "id": "M2",
+      "title": "Scan",
+      "goal": "Add items by barcode and get expiry reminders.",
+      "exit": [
+        "Scanning a barcode fills in the name and a usual shelf life for 8 of 10 common groceries.",
+        "A reminder arrives the morning an item has 3 days left."
+      ]
+    },
+    {
+      "id": "M3",
+      "title": "Share",
+      "goal": "A household shares one pantry across phones.",
+      "exit": [
+        "2 phones show the same pantry within 5 seconds of a change.",
+        "Edits made offline on both phones merge with no lost item."
+      ]
+    }
+  ],
+  "order": ["DATA", "UI", "OFF", "SYNC"]
+}

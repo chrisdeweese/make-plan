@@ -1,0 +1,50 @@
+/* Layout only: controls, typography and press feedback come from Juice. */
+.rm-plan { min-width: 0; overflow-wrap: anywhere; }
+.rm-plan :is(.field, .input, .segmented, .rm-heading, form) { min-width: 0; max-width: 100%; }
+.rm-plan .rm-tools .input, .rm-plan .rm-disposition, .rm-state .input { height: var(--h-md); border-radius: var(--r-full); }
+.rm-plan select:is(.rm-disposition, .rm-tools *, .rm-state *) { width: auto; padding-left: var(--s-3); padding-right: var(--s-8); font-size: var(--t-sm); }
+.rm-search { position: relative; min-width: min(100%, 14rem); }
+.rm-plan .rm-tools .label { margin-left: auto; }
+.rm-plan .rm-tools .label:empty { display: none; }
+.rm-section { padding-block: var(--s-4) 0; border-top: 1px solid var(--border); }
+.rm-heading { flex: 1 1 15rem; }
+.rm-heading h2 { min-width: 0; }
+.rm-link { display: inline; padding: 0; background: none; border: none; cursor: pointer; text-align: left; overflow-wrap: anywhere; }
+.rm-link:hover { text-decoration: underline; text-underline-offset: var(--s-1); }
+.rm-link .i { display: inline-block; width: 1em; height: 1em; vertical-align: middle; }
+.rm-progress { width: 10rem; max-width: 100%; }
+.rm-plan .rm-ticket { display: grid; grid-template-columns: minmax(5rem, max-content) minmax(0,1fr) auto auto; padding-block: var(--s-3); }
+.rm-ticket .label { max-width: 8rem; }
+.rm-ticket .i { color: var(--text-3); }
+.rm-ticket:not([data-scope="in"]) .rm-title { color: var(--text-2); }
+.rm-ticket[data-scope="cut"] .rm-title { text-decoration: line-through; }
+.rm-parent { max-width: 100%; }
+.rm-selection, .rm-state { padding: var(--s-4); background: var(--surface); border-radius: var(--r-md); }
+.rm-selection strong { margin-right: auto; }
+.rm-plan [data-rm-bulk] { position: sticky; top: var(--s-2); z-index: 1; }
+.rm-plan .rm-check { align-items: flex-start; }
+.rm-copy { white-space: pre-wrap; max-width: 72ch; }
+.rm-plan .rm-dialog { max-height: 90dvh; overflow-y: auto; overscroll-behavior: contain; }
+.rm-plan .rm-dialog textarea { min-height: calc(var(--h-sm) * 2); max-height: 14rem; }
+.rm-plan .rm-fields { --min: 12rem; }
+.rm-plan [aria-busy] { opacity: .65; }
+@media (min-width: 721px) {
+  .rm-plan .rm-dialog { width: min(560px, 100% - 2 * var(--s-4)); }
+}
+@media (max-width: 720px) {
+  .rm-tools .segmented { width: 100%; }
+  .rm-tools .segmented label { flex: 1; justify-content: center; padding-inline: var(--s-1); font-size: var(--t-sm); }
+  .rm-plan .rm-tools select { flex: 1; }
+  .rm-plan .rm-tools .label { width: 100%; }
+  .rm-plan .rm-ticket { grid-template-columns: minmax(0,1fr) auto; gap: var(--s-1) var(--s-2); padding-inline: 0; }
+  .rm-ticket .rm-title { grid-column: 1 / -1; grid-row: 2; font-size: var(--t-md); }
+  .rm-ticket .i { display: none; }
+  .rm-plan .rm-heading { flex-basis: 9rem; flex-wrap: wrap; }
+  .rm-heading h2 { flex: 1; }
+  .rm-section .rm-progress { width: 100%; }
+  .rm-state { padding: var(--s-3); }
+  .rm-state form { flex-wrap: wrap; }
+}
+@media (max-width: 360px) {
+  .rm-tools .segmented label { font-size: var(--t-xs); }
+}

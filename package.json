@@ -1,0 +1,41 @@
+{
+  "name": "plan",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Local-first project planning, owner review and verified agent progress.",
+  "type": "module",
+  "bin": {
+    "plan": "cli.mjs"
+  },
+  "scripts": {
+    "serve": "node cli.mjs serve",
+    "test": "node --test --test-reporter=dot test/*.test.mjs hosted.test.mjs mcp.test.mjs",
+    "site:test": "node test/site.mjs",
+    "check": "npm test && npm run site:test",
+    "bench": "node test/bench.mjs",
+    "demo": "node cli.mjs demo",
+    "start": "node cli.mjs serve"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@vercel/blob": "3.0.1"
+  },
+  "license": "MIT",
+  "files": [
+    "cli.mjs",
+    "server.mjs",
+    "mcp.mjs",
+    "lib/",
+    "public/",
+    "example/",
+    "reference/",
+    "docs/",
+    "SKILL.md",
+    "LICENSE",
+    "README.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md"
+  ]
+}

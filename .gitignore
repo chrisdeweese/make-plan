@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+*.tmp
+.lock/
+.env
+.env.*
+.vercel/
+*.tgz
+coverage/

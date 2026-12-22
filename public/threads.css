@@ -1,0 +1,15 @@
+/* Keep the conversation readable in the wide plan shell. */
+.th-page { min-width: 0; width: 100%; max-width: 46rem; margin-inline: auto; overflow-wrap: anywhere; }
+.th-page :is(.row, .row > *, .field, .input, .composer, textarea, .option, form) { min-width: 0; }
+.th-page :is(.option small, .item b) { display: block; }
+.th-page .option small { margin-top: var(--s-1); }
+.th-page .composer { grid-template-columns: minmax(0, 1fr); }
+.th-page .composer textarea { min-height: var(--h-lg); }
+.th-page .field { grid-template-columns: minmax(0, 1fr); }
+.th-page .th-body { white-space: pre-wrap; }
+.th-page [role="alert"] { scroll-margin-block: var(--s-8); }
+@media (max-width: 720px) {
+  .th-page .item { flex-wrap: wrap; padding-inline: 0; }
+  .th-page .item .grow { flex-basis: 60%; }
+  .th-page .option { align-items: flex-start; }
+}
